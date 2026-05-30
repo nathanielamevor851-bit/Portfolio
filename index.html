@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nathaniel">
+    <meta name="description" content="My personal Portfolio website">
+    <meta name="keywords" content="Nathaniel, Portfolio, Web Developer, Software Engineer">
+
+    <!--link to the main CSS file-->
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/mediaQuery.css">
+
+    <!--link to the font awesome icons--->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/brands.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" 
+    href="https://cdnjs.cloudFlare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!--link to the favicon-->
+    <link rel="icon" href="Images/favicon.png" type="image/x-icon">
+
+
+    <title>Nathaniel's Portfolio</title>
+</head>
+<body>
+    <!---Header Section--->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/app.png" alt="Nathaniel">
+                </a>
+            </div>
+            <nav>
+                
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                
+            </nav>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search projects..." class="search-input">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com" class="social-icon" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com" class="social-icon" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://twitter.com/calito580" class="social-icon" title="twitter" aria-label="twitter"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com" class="social-icon" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/0595159400" class="social-icon" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>  
+                <a href="https://www.youtube.com" class="social-icon" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/0242796361" class="social-icon" title="Whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+             </div>
+
+
+            <div class="options-menu">
+                <button class="options-btn" title="Options" aria-label="Options">
+                    <i class="fas fa-ellipsis-v"></i>
+                </button>
+                <div class="options-dropdown">
+                    <a href="#" class="option-item">
+                        <i class="fas fa-download"></i>
+                        <span>Download Resume</span>
+                    </a>
+                    <a href="#" class="option-item">
+                        <i class="fas fa-moon"></i>
+                        <span>Dark Mode</span>
+                    </a>
+                    <a href="#" class="option-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!---Home Section--->
+    <section id="home">
+        <video autoplay muted loop class="home-video">
+            <source src="videos/istockphoto-1878863310-640_adpp_is.mp4" type="video/mp4">
+        </video>
+        <div class="home-content">
+            <div class="home-text">
+                <h1>Hi, I'm <span>Nathaniel</span></h1>
+                <p class="subtitle">Web Developer & Software Engineer</p>
+                <p class="description">Crafting beautiful, functional web experiences with modern technologies. Passionate about clean code and innovative solutions.</p>
+                
+                <div class="home-details">
+                    <p class="detail-text">I'm a full-stack developer with 5+ years of experience building web applications and digital solutions. I specialize in creating responsive, user-friendly interfaces combined with robust backend systems. My expertise spans across JavaScript, React, Node.js, MongoDB, and modern web frameworks.</p>
+                    
+                    <p class="detail-text2">I believe in writing clean, maintainable code and delivering projects that exceed expectations. Every project I work on is an opportunity to create something meaningful and impactful. When I'm not coding, you can find me exploring new technologies or contributing to open-source projects.</p>
+                    
+                    <div class="home-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-code"></i>
+                            <span>Full-Stack Development</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-rocket"></i>
+                            <span>Performance Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="home-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                
+            </div>
+          
+        </div>
+    </section>
+    
+    <!--About Section-->
+     <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2><strong>ABOUT ME</strong></h2>
+                <p class="section-subtitle">Get to know me better</p>
+           
+             </div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm Nathaniel, a passionate web developer and software engineer with a keen eye for detail and a love for creating seamless user experiences. With expertise in modern web technologies, I transform ideas into beautiful, functional digital solutions.</p>
+                    <p>I'm constantly learning and exploring new technologies to stay at the forefront of web development. My approach combines clean code, intuitive design, and strategic problem-solving to deliver exceptional results.</p>
+                </div>
+                <div class="about-stats">
+                    <h2><strong>MY STATS</strong></h2>
+                    <div class="stat">
+                        <h3>5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>40+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10</h3>
+                        <p>Awards Won</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>On-Time Delivery</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Quality Assurance</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Innovative Solutions</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Client Retention</p>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-section">
+                <h3><strong>MY SKILLS</strong></h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-html5"></i>
+                        <h4>HTML5</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt"></i>
+                        <h4>CSS3</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js-square"></i>
+                        <h4>JavaScript</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-react"></i>
+                        <h4>React</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-node-js"></i>
+                        <h4>Node.js</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database"></i>
+                        <h4>Databases</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-cloud"></i>
+                        <h4>Cloud Services</h4>
+                    </div>
+       
+                    
+                </div>
+            </div>
+
+            <div class="tools">
+                <h2><strong>TOOLS I USE</strong></h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <i class="fas fa-code"></i>
+                        <h4>VS Code</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-terminal"></i>
+                        <h4>Git & GitHub</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-cubes"></i>
+                        <h4>Docker</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-cloud"></i>
+                        <h4>AWS</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-project-diagram"></i>
+                        <h4>Jira</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Slack</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-database"></i>
+                        <h4>MongoDB</h4>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-server"></i>
+                        <h4>Express.js</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="cv">
+                <a href="Nathaniel's CV.pdf" class="btn btn-primary" download>Download My CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!--Projects Section-->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2><strong>MY PROJECTS</strong></h2>
+                <p class="section-subtitle">A showcase of my work</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image project-image-1">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-stack e-commerce solution with product catalog, shopping cart, and secure payment integration. Built with React, Node.js, and MongoDB for optimal performance and scalability.</p>
+                    <a href="#" class="btn btn-primary">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image project-image-2">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Task Management App</h3>
+                    <p>A collaborative task management application with real-time updates, user authentication, and team collaboration features. Developed using React, Firebase, and Material-UI for a seamless user experience.</p>
+                    <a href="#" class="btn btn-primary">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image project-image-3">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <h3>Weather Dashboard</h3>
+                    <p>An interactive weather application featuring real-time forecasts, location search, and beautiful data visualizations. Created with vanilla JavaScript, HTML5, CSS3, and integrated weather API for live data.</p>
+                    <a href="#" class="btn btn-primary">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image project-image-4">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Social Media Dashboard</h3>
+                    <p>A comprehensive social media management dashboard with analytics, scheduling, and multi-platform posting. Built with Next.js, TypeScript, and Supabase for real-time analytics and insights.</p>
+                    <a href="#" class="btn btn-primary">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image project-image-5">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Fitness Tracker</h3>
+                    <p>A mobile-friendly fitness tracking application with workout logging, progress charts, and personalized recommendations. Developed using React Native, Redux, and Firebase backend integration.</p>
+                    <a href="#" class="btn btn-primary">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image project-image-6">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Blog Platform</h3>
+                    <p>A modern blogging platform with content management, user authentication, and social sharing features. Implemented using Vue.js, GraphQL, and PostgreSQL for optimal content delivery and user engagement.</p>
+                    <a href="#" class="btn btn-primary">View Project</a>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!--Contact Section-->
+     <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2><strong>CONTACT ME</strong></h2>
+                <p class="section-subtitle">Let's work together</p>
+            </div>
+            <div class="contact-content">
+                <form action="#" method="post" class="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +233 242 796 361</p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:nathanielamevor63@gmail.com">nathanielamevor63@gmail.com</a></p>
+                    <div class="contact-social">
+                        <p>Connect with me:</p>
+                        <div class="social-links-contact">
+                            <a href="https://github.com/nathanielamevor" class="social-icon-contact" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/nathaniel-amevor" class="social-icon-contact" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://twitter.com/calito580" class="social-icon-contact" title="Twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                            <a href="https://www.instagram.com/nathanielamevor" class="social-icon-contact" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/0595159400" class="social-icon-contact" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.youtube.com" class="social-icon-contact" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://wa.me/0242796361" class="social-icon-contact" title="Whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.tiktok.com" class="social-icon-contact" title="TikTok" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://www.snapchat.com" class="social-icon-contact" title="Snapchat" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
+                            <a href="https://www.pinterest.com" class="social-icon-contact" title="Pinterest" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!---Footer Section--->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Nathaniel</h4>
+                <p>Web Developer & Software Engineer creating beautiful digital solutions.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Me</h4>
+                <div class="social-links">
+                    <a href="https://github.com/nathanielamevor" class="social-icon" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/nathaniel-amevor" class="social-icon" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/calito580" class="social-icon" title="Twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/nathanielamevor" class="social-icon" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/0595159400" class="social-icon" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.youtube.com" class="social-icon" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/0242796361" class="social-icon" title="Whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nathaniel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file -->
+    <script src="javascript/functions.js"></script>
+</body>
+</html>
